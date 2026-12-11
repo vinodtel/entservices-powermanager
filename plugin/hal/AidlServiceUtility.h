@@ -44,6 +44,5 @@ private:
 
     std::unordered_map<std::string, BackendType> mBackendType;
     bool mServiceManagerAvailable = false;
-    bool isServiceRunningSDB(const std::string& serviceName);
-    bool isServiceRunningShell(const std::string& serviceName);
+    bool isServiceRunning(const std::string& serviceName);
 };
